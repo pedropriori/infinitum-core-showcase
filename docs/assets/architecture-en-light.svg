@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 628" width="1280" height="628" role="img" aria-labelledby="architecture-en-light-title architecture-en-light-desc">
+<title id="architecture-en-light-title">Architecture</title>
+<desc id="architecture-en-light-desc">Agents use the hook and the MCP server. The person uses Atlas, a web app in a separate repository. All three call the same domain library, which writes to Postgres. Echo receives captures and writes to the same database.</desc>
+<defs>
+<marker id="architecture-en-light-a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 7 4 1 7" fill="none" stroke="#6a6862" stroke-width="1.4"/></marker>
+</defs>
+<rect x="0.75" y="0.75" width="1278.5" height="626.5" rx="16" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1.5"/>
+<line x1="256" y1="104" x2="358" y2="104" stroke="#6a6862" stroke-width="1.5" marker-end="url(#architecture-en-light-a)" marker-start="url(#architecture-en-light-a)"/>
+<text x="308" y="92" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="middle" xml:space="preserve">events</text>
+<line x1="256" y1="244" x2="358" y2="244" stroke="#6a6862" stroke-width="1.5" marker-end="url(#architecture-en-light-a)" marker-start="url(#architecture-en-light-a)"/>
+<text x="308" y="232" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="middle" xml:space="preserve">stdio</text>
+<line x1="256" y1="384" x2="358" y2="384" stroke="#6a6862" stroke-width="1.5" marker-end="url(#architecture-en-light-a)" marker-start="url(#architecture-en-light-a)"/>
+<text x="308" y="372" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="middle" xml:space="preserve">web</text>
+<line x1="256" y1="524" x2="358" y2="524" stroke="#6a6862" stroke-width="1.5" marker-end="url(#architecture-en-light-a)"/>
+<text x="308" y="512" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="middle" xml:space="preserve">HTTP</text>
+<line x1="640" y1="104" x2="710" y2="104" stroke="#6a6862" stroke-width="1.5" marker-end="url(#architecture-en-light-a)"/>
+<text x="676" y="92" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="middle" xml:space="preserve">TS</text>
+<line x1="640" y1="244" x2="710" y2="244" stroke="#6a6862" stroke-width="1.5" marker-end="url(#architecture-en-light-a)"/>
+<text x="676" y="232" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="middle" xml:space="preserve">TS</text>
+<line x1="640" y1="384" x2="710" y2="384" stroke="#6a6862" stroke-width="1.5" marker-end="url(#architecture-en-light-a)"/>
+<text x="676" y="372" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="middle" xml:space="preserve">TS</text>
+<line x1="912" y1="244" x2="982" y2="244" stroke="#6a6862" stroke-width="1.5" marker-end="url(#architecture-en-light-a)" marker-start="url(#architecture-en-light-a)"/>
+<text x="948" y="232" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="middle" xml:space="preserve">SQL</text>
+<line x1="640" y1="524" x2="982" y2="524" stroke="#6a6862" stroke-width="1.5" marker-end="url(#architecture-en-light-a)"/>
+<text x="812" y="512" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="middle" xml:space="preserve">SQL</text>
+<rect x="40" y="48" width="216" height="252" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="64" y="88" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">Agents</text>
+<text x="64" y="118" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">Claude Code, Codex</text>
+<text x="64" y="143" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">Windows and macOS</text>
+<rect x="40" y="328" width="216" height="112" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="64" y="368" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">Person</text>
+<text x="64" y="398" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">decides and follows</text>
+<rect x="40" y="468" width="216" height="112" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="64" y="508" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">Loose idea</text>
+<text x="64" y="538" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">phone, terminal</text>
+<rect x="360" y="48" width="280" height="112" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="384" y="88" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">Hook</text>
+<text x="384" y="118" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">watches the session and</text>
+<text x="384" y="143" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">stops a call before it runs</text>
+<rect x="360" y="188" width="280" height="112" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="384" y="228" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">MCP server</text>
+<text x="384" y="258" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">29 tools with contracts</text>
+<text x="384" y="283" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">playbooks on demand</text>
+<rect x="360" y="328" width="280" height="112" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="384" y="368" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">Atlas</text>
+<text x="384" y="398" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">web app</text>
+<text x="384" y="423" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">in a separate repository</text>
+<rect x="360" y="468" width="280" height="112" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="384" y="508" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">Echo</text>
+<text x="384" y="538" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">Cloudflare Worker</text>
+<text x="384" y="563" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">files in R2</text>
+<rect x="712" y="48" width="200" height="392" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="736" y="88" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">Domain</text>
+<text x="736" y="118" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">brief</text>
+<text x="736" y="143" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">checkpoint</text>
+<text x="736" y="168" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">tasks</text>
+<text x="736" y="193" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">stories</text>
+<text x="736" y="218" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">decisions</text>
+<text x="736" y="243" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">sessions and cost</text>
+<text x="736" y="384" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#8a6a26" text-anchor="start" xml:space="preserve">one set of rules,</text>
+<text x="736" y="409" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#8a6a26" text-anchor="start" xml:space="preserve">three entry points</text>
+<rect x="984" y="48" width="256" height="532" rx="10" fill="#f1ebdd" stroke="#8a6a26" stroke-width="1.5"/>
+<text x="1008" y="90" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#8a6a26" text-anchor="start" xml:space="preserve">Postgres</text>
+<line x1="1008" y1="116" x2="1216" y2="116" stroke="#8a6a26" stroke-opacity="0.3" stroke-width="1"/>
+<text x="1008" y="158" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="start" xml:space="preserve">RLS per account</text>
+<line x1="1008" y1="188" x2="1216" y2="188" stroke="#8a6a26" stroke-opacity="0.3" stroke-width="1"/>
+<text x="1008" y="230" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="start" xml:space="preserve">constraints</text>
+<line x1="1008" y1="260" x2="1216" y2="260" stroke="#8a6a26" stroke-opacity="0.3" stroke-width="1"/>
+<text x="1008" y="302" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="start" xml:space="preserve">status transitions</text>
+<line x1="1008" y1="332" x2="1216" y2="332" stroke="#8a6a26" stroke-opacity="0.3" stroke-width="1"/>
+<text x="1008" y="374" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="start" xml:space="preserve">acyclic dependencies</text>
+<line x1="1008" y1="404" x2="1216" y2="404" stroke="#8a6a26" stroke-opacity="0.3" stroke-width="1"/>
+<text x="1008" y="446" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="start" xml:space="preserve">limits in policy</text>
+<line x1="1008" y1="476" x2="1216" y2="476" stroke="#8a6a26" stroke-opacity="0.3" stroke-width="1"/>
+<text x="1008" y="518" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="start" xml:space="preserve">event on every write</text>
+</svg>

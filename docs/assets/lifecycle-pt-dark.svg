@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 532" width="1280" height="532" role="img" aria-labelledby="lifecycle-pt-dark-title lifecycle-pt-dark-desc">
+<title id="lifecycle-pt-dark-title">A vida de uma conversa</title>
+<desc id="lifecycle-pt-dark-desc">Cinco momentos: abrir, pegar uma task, trabalhar, gravar onde parou e fechar. Em cada um, o que o agente faz, o que o hook faz e o que fica no banco.</desc>
+<defs>
+<marker id="lifecycle-pt-dark-a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 7 4 1 7" fill="none" stroke="#a09e96" stroke-width="1.4"/></marker>
+</defs>
+<rect x="0.75" y="0.75" width="1278.5" height="530.5" rx="16" fill="#151514" stroke="#3b3b38" stroke-width="1.5"/>
+<text x="40" y="150" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#a09e96" text-anchor="start" xml:space="preserve">Agente</text>
+<text x="40" y="270" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#a09e96" text-anchor="start" xml:space="preserve">Hook</text>
+<line x1="40" y1="204" x2="1240" y2="204" stroke="#3b3b38" stroke-width="1.5"/>
+<text x="40" y="390" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#e3ba69" text-anchor="start" xml:space="preserve">Banco</text>
+<line x1="40" y1="324" x2="1240" y2="324" stroke="#3b3b38" stroke-width="1.5"/>
+<text x="164" y="60" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" fill="#e3ba69" text-anchor="start" xml:space="preserve">1</text>
+<text x="186" y="60" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#f5f4ef" text-anchor="start" xml:space="preserve">Abre</text>
+<rect x="152" y="96" width="204" height="96" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="168" y="150" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">lê o brief</text>
+<rect x="152" y="216" width="204" height="96" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="168" y="259" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">acha o projeto</text>
+<text x="168" y="284" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">pela pasta</text>
+<rect x="152" y="336" width="204" height="96" rx="10" fill="#2b271d" stroke="#e3ba69" stroke-width="1.5"/>
+<text x="168" y="390" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">sessão aberta</text>
+<text x="382" y="60" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" fill="#e3ba69" text-anchor="start" xml:space="preserve">2</text>
+<text x="404" y="60" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#f5f4ef" text-anchor="start" xml:space="preserve">Pega</text>
+<rect x="370" y="96" width="204" height="96" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="386" y="150" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">claim_task</text>
+<rect x="370" y="336" width="204" height="96" rx="10" fill="#2b271d" stroke="#e3ba69" stroke-width="1.5"/>
+<text x="386" y="379" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">task com dona,</text>
+<text x="386" y="404" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">evento gravado</text>
+<text x="600" y="60" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" fill="#e3ba69" text-anchor="start" xml:space="preserve">3</text>
+<text x="622" y="60" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#f5f4ef" text-anchor="start" xml:space="preserve">Trabalha</text>
+<rect x="588" y="96" width="204" height="96" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="604" y="139" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">edita, testa,</text>
+<text x="604" y="164" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">faz commit</text>
+<rect x="588" y="216" width="204" height="96" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="604" y="259" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">gates antes,</text>
+<text x="604" y="284" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">fatos depois</text>
+<text x="818" y="60" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" fill="#e3ba69" text-anchor="start" xml:space="preserve">4</text>
+<text x="840" y="60" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#f5f4ef" text-anchor="start" xml:space="preserve">Grava</text>
+<rect x="806" y="96" width="204" height="96" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="822" y="150" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">checkpoint</text>
+<rect x="806" y="216" width="204" height="96" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="822" y="259" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">cobra se o</text>
+<text x="822" y="284" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">estado mudou</text>
+<rect x="806" y="336" width="204" height="96" rx="10" fill="#2b271d" stroke="#e3ba69" stroke-width="1.5"/>
+<text x="822" y="379" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">perguntas,</text>
+<text x="822" y="404" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">próximos passos</text>
+<text x="1036" y="60" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" fill="#e3ba69" text-anchor="start" xml:space="preserve">5</text>
+<text x="1058" y="60" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#f5f4ef" text-anchor="start" xml:space="preserve">Fecha</text>
+<rect x="1024" y="216" width="204" height="96" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="1040" y="259" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">soma uso e custo</text>
+<text x="1040" y="284" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">em outro processo</text>
+<rect x="1024" y="336" width="204" height="96" rx="10" fill="#2b271d" stroke="#e3ba69" stroke-width="1.5"/>
+<text x="1040" y="390" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">sessão encerrada</text>
+<path d="M1134 432 V474 Q1134 484 1124 484 H264 Q254 484 254 474 V438" fill="none" stroke="#e3ba69" stroke-width="2" marker-end="url(#lifecycle-pt-dark-a)"/>
+<rect x="444" y="466" width="500" height="36" fill="#151514"/>
+<text x="694" y="490" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#e3ba69" text-anchor="middle" xml:space="preserve">a próxima conversa, de qualquer agente, começa daqui</text>
+</svg>

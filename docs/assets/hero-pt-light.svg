@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 592" width="1280" height="592" role="img" aria-labelledby="hero-pt-light-title hero-pt-light-desc">
+<title id="hero-pt-light-title">Infinitum Core</title>
+<desc id="hero-pt-light-desc">Três conversas separadas, de agentes e máquinas diferentes, leem e gravam na mesma linha contínua de estado em Postgres.</desc>
+<defs>
+<marker id="hero-pt-light-a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 7 4 1 7" fill="none" stroke="#6a6862" stroke-width="1.4"/></marker>
+</defs>
+<rect x="0.75" y="0.75" width="1278.5" height="590.5" rx="16" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1.5"/>
+<text x="80" y="84" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#8a6a26" text-anchor="start" letter-spacing="4" xml:space="preserve">INFINITUM CORE</text>
+<text x="78" y="168" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="600" fill="#1a1a19" text-anchor="start" letter-spacing="-2" xml:space="preserve">A conversa acaba.</text>
+<text x="78" y="240" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="600" fill="#1a1a19" text-anchor="start" letter-spacing="-2" xml:space="preserve">O trabalho continua.</text>
+<text x="80" y="296" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">Gestão de projetos para equipes de uma pessoa e vários agentes de código:</text>
+<text x="80" y="328" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">tasks, histórias, decisões e contexto de todos os projetos, num só lugar.</text>
+<line x1="112" y1="500" x2="112" y2="430" stroke="#6a6862" stroke-width="1.5" marker-end="url(#hero-pt-light-a)"/>
+<line x1="352" y1="428" x2="352" y2="498" stroke="#6a6862" stroke-width="1.5" marker-end="url(#hero-pt-light-a)"/>
+<rect x="80" y="384" width="304" height="44" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="112" y="412" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="start" xml:space="preserve">claude-code@windows</text>
+<text x="124" y="472" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">get_context</text>
+<text x="340" y="472" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="end" xml:space="preserve">checkpoint</text>
+<line x1="464" y1="500" x2="464" y2="430" stroke="#6a6862" stroke-width="1.5" marker-end="url(#hero-pt-light-a)"/>
+<line x1="728" y1="428" x2="728" y2="498" stroke="#6a6862" stroke-width="1.5" marker-end="url(#hero-pt-light-a)"/>
+<rect x="432" y="384" width="328" height="44" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="464" y="412" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="start" xml:space="preserve">codex@mac</text>
+<text x="476" y="472" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">get_context</text>
+<text x="716" y="472" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="end" xml:space="preserve">checkpoint</text>
+<line x1="840" y1="500" x2="840" y2="430" stroke="#6a6862" stroke-width="1.5" marker-end="url(#hero-pt-light-a)"/>
+<line x1="1096" y1="428" x2="1096" y2="498" stroke="#6a6862" stroke-width="1.5" marker-end="url(#hero-pt-light-a)"/>
+<rect x="808" y="384" width="320" height="44" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="840" y="412" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="start" xml:space="preserve">claude-code@windows</text>
+<text x="852" y="472" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">get_context</text>
+<text x="1084" y="472" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#6a6862" text-anchor="end" xml:space="preserve">done</text>
+<line x1="80" y1="508" x2="1200" y2="508" stroke="#8a6a26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="112" cy="508" r="7" fill="#f8f7f3" stroke="#8a6a26" stroke-width="3"/>
+<circle cx="352" cy="508" r="7" fill="#f8f7f3" stroke="#8a6a26" stroke-width="3"/>
+<circle cx="464" cy="508" r="7" fill="#f8f7f3" stroke="#8a6a26" stroke-width="3"/>
+<circle cx="728" cy="508" r="7" fill="#f8f7f3" stroke="#8a6a26" stroke-width="3"/>
+<circle cx="840" cy="508" r="7" fill="#f8f7f3" stroke="#8a6a26" stroke-width="3"/>
+<circle cx="1096" cy="508" r="7" fill="#f8f7f3" stroke="#8a6a26" stroke-width="3"/>
+<text x="80" y="550" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#8a6a26" text-anchor="start" xml:space="preserve">Postgres</text>
+<text x="168" y="550" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">tasks · decisões · histórias · sessões · eventos</text>
+</svg>

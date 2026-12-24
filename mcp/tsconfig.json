@@ -1,0 +1,25 @@
+{
+  // O Node roda os .ts direto (type stripping, Node >= 22.18): não há build nem dist/.
+  // O tsc só confere tipos (noEmit); por isso só sintaxe apagável (erasableSyntaxOnly) e
+  // imports com a extensão .ts real (allowImportingTsExtensions).
+  "compilerOptions": {
+    "target": "es2023",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "types": ["node"],
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "useUnknownInCatchVariables": true,
+    "skipLibCheck": true
+  },
+  "include": ["src", "test", "scripts", "eslint.config.ts"]
+}

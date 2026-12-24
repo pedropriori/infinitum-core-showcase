@@ -1,0 +1,191 @@
+{
+  "$comment": "Definição canônica da harness (HARNESS-SPEC-v0.2 §3, §6). Compilada para cada cliente por `infinitum-hook install --client <nome>`; entra no hash harness_version. Limiares numéricos que mudam por projeto ficam na tabela policy do Core (CONTEXT_SOFT_LIMIT); aqui ficam as regras determinísticas e o mapeamento de eventos.",
+  "version": 1,
+  "clients": {
+    "claude": {
+      "actor_name": "claude-code",
+      "settings_file": "~/.claude/settings.json",
+      "transcript": "claude",
+      "constitution": "native",
+      "echoes_blocked_prompt": true,
+      "events": {
+        "SessionStart": { "canonical": "session.start", "timeout": 30 },
+        "UserPromptSubmit": { "canonical": "prompt.submit", "timeout": 10 },
+        "PreToolUse": {
+          "canonical": "tool.before",
+          "timeout": 15,
+          "matcher": "^(Bash|PowerShell|Write|Edit|MultiEdit|NotebookEdit|apply_patch|mcp__.*)$"
+        },
+        "PostToolUse": {
+          "canonical": "tool.after",
+          "timeout": 15,
+          "matcher": "Bash|PowerShell|Write|Edit|MultiEdit|NotebookEdit|mcp__infinitum-core__.*"
+        },
+        "PostToolUseFailure": { "canonical": "tool.after", "timeout": 15 },
+        "Stop": { "canonical": "turn.end", "timeout": 30 },
+        "PreCompact": { "canonical": "context.compact", "timeout": 30 },
+        "SessionEnd": { "canonical": "session.end", "timeout": 5 }
+      }
+    },
+    "codex": {
+      "$comment": "Codex CLI/app (hooks.json no formato do Claude; doc learn.chatgpt.com/docs/hooks, 2026-09). Edição é apply_patch (patch em tool_input.command); shell é Bash. SessionEnd tem teto de 3 s. O Codex só lê AGENTS.md da raiz git do repo-filho para baixo: o session.start injeta o da raiz Infinitum. context_limit 0 = o brief + constituição não são cortados em 2.500 tokens.",
+      "actor_name": "codex",
+      "settings_file": "~/.codex/hooks.json",
+      "transcript": "codex",
+      "constitution": "inject",
+      "echoes_blocked_prompt": false,
+      "events": {
+        "SessionStart": { "canonical": "session.start", "timeout": 30, "context_limit": 0 },
+        "UserPromptSubmit": { "canonical": "prompt.submit", "timeout": 10 },
+        "PreToolUse": {
+          "canonical": "tool.before",
+          "timeout": 15,
+          "matcher": "^(Bash|PowerShell|Write|Edit|MultiEdit|NotebookEdit|apply_patch|mcp__.*)$"
+        },
+        "PostToolUse": {
+          "canonical": "tool.after",
+          "timeout": 15,
+          "matcher": "Bash|apply_patch|mcp__infinitum-core__.*"
+        },
+        "Stop": { "canonical": "turn.end", "timeout": 30 },
+        "PreCompact": { "canonical": "context.compact", "timeout": 30 },
+        "SessionEnd": { "canonical": "session.end", "timeout": 3 }
+      }
+    }
+  },
+  "core_tool_prefix": "mcp__infinitum-core__",
+  "patch_tools": ["apply_patch"],
+  "state_dir": "~/.infinitum/harness",
+  "g1": {
+    "$comment": "G1 checkpoint (§6): mudança de estado sem checkpoint desta conversa, ou checkpoint velho. Mudança significativa = escrita no Core ou commit; arquivo editado conta só para o checkpoint velho.",
+    "core_write_tools": ["claim_task", "release_task", "update_task", "create_task", "create_capture", "triage_capture", "propose_decision", "update_project", "create_project", "move_task", "create_story", "update_story"],
+    "turns_after_change": 3,
+    "stale_turns": 8
+  },
+  "g4": {
+    "$comment": "G4 segredo (§6): nega escrita/commit com padrão de chave. Falha do gate = nega. Arquivo ignorado pelo git (ex.: .env) pode receber segredo. placeholder: trecho casado que também casa aqui é marcador de doc (ex.: frm_live_REPLACE_WITH_SECRET), não segredo. O commit escaneia o que ele leva: o staged; + worktree rastreado com -a/-i/-o/-p ou pathspec; + untracked quando roda antes, no mesmo comando, um git fora de index_readonly_commands (ex.: git add -A &&) ou quando os argumentos do commit não se deixam ler.",
+    "write_tools": ["Write", "Edit", "MultiEdit", "NotebookEdit"],
+    "shell_tools": ["Bash", "PowerShell"],
+    "env_file_pattern": "^\\.env(\\..+)?$",
+    "env_file_allowed": ["^\\.env\\.example$", "^\\.env\\.sample$", "^\\.env\\.template$"],
+    "secret_patterns": [
+      { "id": "aws-access-key", "pattern": "AKIA[0-9A-Z]{16}" },
+      { "id": "github-token", "pattern": "gh[pousr]_[A-Za-z0-9_]{36,}" },
+      { "id": "stripe-key", "pattern": "[rsp]k_live_[A-Za-z0-9]{20,}" },
+      { "id": "anthropic-key", "pattern": "sk-ant-[A-Za-z0-9_-]{20,}" },
+      { "id": "openai-key", "pattern": "sk-(proj-)?[A-Za-z0-9]{40,}" },
+      { "id": "npm-token", "pattern": "npm_[A-Za-z0-9]{36,}" },
+      { "id": "private-key", "pattern": "-----BEGIN (RSA |EC |DSA |OPENSSH )?PRIVATE KEY-----" },
+      { "id": "jwt", "pattern": "eyJ[A-Za-z0-9_-]{20,}\\.eyJ[A-Za-z0-9_-]{20,}\\.[A-Za-z0-9_-]{10,}" },
+      { "id": "db-url-with-password", "pattern": "postgres(ql)?://[^\\s:/@'\"]+:[^\\s@<>'\"$]{8,}@" },
+      { "id": "assigned-secret", "pattern": "(api[_-]?key|secret|token|password|passwd)[\"']?\\s*[:=]\\s*[\"'][A-Za-z0-9+/_.=-]{24,}[\"']", "flags": "i" }
+    ],
+    "placeholder": { "pattern": "REPLACE[_-]?(WITH|ME)|YOUR[_-]|CHANGE[_-]?ME|PLACEHOLDER|EXAMPLE|x{8,}", "flags": "i" },
+    "index_readonly_commands": ["status", "diff", "log", "show", "rev-parse", "ls-files", "check-ignore", "grep", "blame", "describe", "shortlog", "branch", "remote", "fetch", "config", "push"]
+  },
+  "g5": {
+    "$comment": "G5 risco (§6, D-31): lista determinística do que é irreversível ou para fora. ask = o humano decide na hora; deny = nunca pelo agente. field = campo de tool_input; omitido = o input inteiro. Ambíguo (decide()) fica para a F3.",
+    "rules": [
+      { "id": "rm-root", "tools": "^(Bash|PowerShell)$", "field": "command", "pattern": "\\brm\\s+(-\\w+\\s+)*-\\w*[rR]\\w*\\s+(/|~|\\$HOME|[A-Za-z]:[\\\\/]?)(\\s|$)", "verdict": "deny", "reason": "apagar a raiz ou o home" },
+      { "id": "rm-recursive", "tools": "^(Bash|PowerShell)$", "field": "command", "pattern": "\\brm\\s+(-\\w+\\s+)*-\\w*[rR]\\w*\\b", "verdict": "ask", "reason": "apagar recursivo (D-31: apagar o que não está em git é propor antes)" },
+      { "id": "remove-item-recurse", "tools": "^(Bash|PowerShell)$", "field": "command", "pattern": "Remove-Item\\b[^\\n]*-Recurse", "flags": "i", "verdict": "ask", "reason": "apagar recursivo (D-31)" },
+      { "id": "git-force-push", "tools": "^(Bash|PowerShell)$", "field": "command", "pattern": "git\\s+push\\b[^\\n;&|]*\\s(-f|--force)(\\s|$)", "verdict": "ask", "reason": "push forçado reescreve histórico remoto" },
+      { "id": "git-reset-hard", "tools": "^(Bash|PowerShell)$", "field": "command", "pattern": "git\\s+reset\\s+[^\\n;&|]*--hard", "verdict": "ask", "reason": "descarta trabalho não commitado" },
+      { "id": "git-clean", "tools": "^(Bash|PowerShell)$", "field": "command", "pattern": "git\\s+clean\\s+-\\w*f", "verdict": "ask", "reason": "apaga arquivos fora do git" },
+      { "id": "git-branch-delete", "tools": "^(Bash|PowerShell)$", "field": "command", "pattern": "git\\s+branch\\s+(-\\w+\\s+)*-D\\b", "verdict": "ask", "reason": "apaga branch sem checar merge" },
+      { "id": "gh-repo-delete", "tools": "^(Bash|PowerShell)$", "field": "command", "pattern": "gh\\s+repo\\s+(delete|archive|rename)\\b", "verdict": "ask", "reason": "mover/renomear/apagar repo é propor antes (D-31)" },
+      { "id": "sql-destructive", "tools": "^(Bash|PowerShell|mcp__(?!infinitum-core__).*)$", "pattern": "\\b(DROP\\s+(TABLE|SCHEMA|DATABASE|ROLE)|TRUNCATE\\b)", "flags": "i", "verdict": "ask", "reason": "SQL destrutivo" },
+      { "id": "db-owner-role", "tools": "^(Bash|PowerShell)$", "field": "command", "pattern": "neondb_owner", "verdict": "ask", "reason": "neondb_owner ignora RLS; migration é propor antes (D-31)" },
+      { "id": "publish", "tools": "^(Bash|PowerShell)$", "field": "command", "pattern": "\\b(npm\\s+publish|vercel\\s+[^\\n]*--prod|wrangler\\s+deploy)\\b", "verdict": "ask", "reason": "ação para fora (regra 10)" },
+      { "id": "mcp-destructive", "tools": "^mcp__.*__(.*[_-])?(delete|drop|remove|trash|pause|reset|revoke|merge|restore)([_-].*)?$", "verdict": "ask", "reason": "ferramenta destrutiva de serviço externo" },
+      { "id": "mcp-outward", "tools": "^mcp__.*__(.*[_-])?(send|publish|share|respond|buy|reply)([_-].*)?$", "verdict": "ask", "reason": "ação para fora em nome do humano (regra 10)" },
+      { "id": "mcp-migration", "tools": "^mcp__.*__(apply_migration|complete_database_migration|run_sql_transaction)$", "verdict": "ask", "reason": "migration é propor antes (D-31)" }
+    ]
+  },
+  "g6": {
+    "$comment": "G6 arquivo proibido (§6): só na criação de arquivo novo pelas ferramentas de escrita. root = pasta Infinitum (pai de systems/).",
+    "write_tools": ["Write", "NotebookEdit"],
+    "forbidden_names": [
+      { "id": "handoff", "pattern": "^(HANDOFF|NEXT[_-]?SESSION)[^/\\\\]*\\.md$", "flags": "i", "where": "estado de sessão vai para o Core: checkpoint(outcome, open_questions, next_steps)" },
+      { "id": "loose-todo", "pattern": "^(TODO|TASKS)\\.md$", "flags": "i", "where": "tasks vivem no Core: create_task ou next_steps do checkpoint" }
+    ],
+    "root_allowed": [
+      "^AGENTS\\.md$", "^CLAUDE\\.md$", "^GEMINI\\.md$", "^README\\.md$", "^NAMING\\.md$",
+      "^skills-lock\\.json$", "^\\.gitignore$"
+    ],
+    "root_where": "a raiz é a constituição (D-32): spec do ecossistema vai para specs/; histórico para archive/; código para o repo-filho em systems/, ventures/ ou labs/; prosa para vault/; estado para o Core"
+  },
+  "g9": {
+    "$comment": "G9 decisão só humana (R-08/R-09): accept_decision chamado por agente precisa de human_quote, e a frase tem de estar numa mensagem do usuário no transcript. decided_by humano é garantido pelo trigger da migration 001.",
+    "accept_tool": "accept_decision",
+    "quote_field": "human_quote"
+  },
+  "resume": {
+    "$comment": "Pausa longa : o cache do Claude vive 1 h; voltar a uma conversa parada regrava o contexto inteiro (média ~183k tokens). Acima de idle_minutes sem chamada ao modelo e min_context tokens de contexto, o prompt.submit segura a primeira mensagem e sugere sessão nova (o brief recria o estado em ~75k). Seguir aqui: responder uma das continue_words (o hook devolve ao modelo a mensagem segurada) ou mandar qualquer outra mensagem; o aviso vale uma vez por pausa. Prompt só com automated_tags (aviso de sessão lateral do app desktop) não é segurado: ninguém está ali para reenviar.",
+    "idle_minutes": 60,
+    "min_context": 150000,
+    "continue_words": ["seguir", "segue", "seguir aqui", "continuar", "continua", "continue", "ok"],
+    "automated_tags": ["system-reminder"],
+    "tail_bytes": 4194304
+  },
+  "lint": {
+    "$comment": "harness lint (§8, §10.1): checagens mecânicas das instruções e dos playbooks, sem banco. Caminhos relativos à raiz Infinitum. Erro sai com código 1; aviso é dívida visível (regra 'só playbook').",
+    "index_file": "AGENTS.md",
+    "index_max_lines": 100,
+    "pointer_files": ["CLAUDE.md", "GEMINI.md"],
+    "pointer_max_lines": 5,
+    "rule_line": "^- \\*\\*(R-\\d{2})\\*\\*",
+    "rule_mechanism": "mecanismo:\\s*(\\S.*)$",
+    "rule_mechanism_debt": "^só playbook",
+    "child_dirs": ["systems", "ventures"],
+    "instruction_files": ["AGENTS.md", "CLAUDE.md", "GEMINI.md"],
+    "state_patterns": [
+      { "id": "left-off-label", "pattern": "^\\s*[-*]?\\s*\\**(left_off|onde parou|parou em|última sessão|próxima sessão|next session|handoff)\\**\\s*[:—]", "flags": "i" },
+      { "id": "state-heading", "pattern": "^#{1,6}\\s.*(onde parou|handoff|próximos passos|status atual|estado atual|última sessão)", "flags": "i" }
+    ],
+    "playbooks_dir": "playbooks",
+    "playbook_catalog": ["start-here", "session-start", "work-loop", "checkpoint", "task", "decision", "capture", "research", "spec-before-code", "verify", "context-hygiene", "orchestration", "change-the-harness", "code-standards", "wiki", "glossario"],
+    "playbook_sections": ["Por quê", "Passos", "Template", "Bom / ruim", "O que impõe"],
+    "playbook_max_lines": 120
+  },
+  "wiki": {
+    "$comment": "wiki lint (MEMORY-SPEC §4, §15; npm run wiki-lint): cada página das zones contra o schema do tipo. Caminho nenhum aqui: layout_file é o único ponto fixo, relativo ao vault; zones (objetos com lint), relation_zones (páginas que valem como alvo de relação, sem lint próprio) e evidence_zones (onde procurar 01-fonte/02-contexto) são chaves de zona do layout; chave ausente no layout é pulada com aviso. Índice, log, Bases e evidência saem pelo layout; skip = nomes que não são objetos (cadernos de feedback e de preferência). label_pattern: rótulos de pesquisa ([FATO], [INFERÊNCIA]…) que nota, conteúdo e ensino não levam (pref-013), avisados só nas páginas das label_zones; evidência e reports/ ficam de fora.",
+    "vault_dir": "vault",
+    "layout_file": "System/layout.yaml",
+    "zones": ["wiki", "reports"],
+    "relation_zones": ["contexts"],
+    "evidence_zones": ["wiki"],
+    "skip": ["(^|/)feedback\\.md$", "(^|/)como-eu-gosto\\.md$"],
+    "legacy_created": "2026-01-01",
+    "state_patterns": ["^\\s*[-*] \\[ \\]", "\\bTODO\\b", "[Pp]r[óo]ximo passo"],
+    "label_zones": ["wiki"],
+    "label_pattern": "\\[(FATO|INFER[ÊE]NCIA|RECOMENDA[ÇC][ÃA]O|ABERTO|sem dado)\\]"
+  },
+  "pricing_usd_per_mtok": {
+    "$comment": "Preço de lista da API em 2026-09. Assinatura não paga por token: é custo equivalente. Modelo ausente = custo não calculado (usage fica gravado).",
+    "claude-opus-5-5": { "input": 4.0, "cache_read": 0.2, "cache_write_5m": 5.0, "cache_write_1h": 8.0, "output": 20.0 },
+    "claude-opus-5": { "input": 5.0, "cache_read": 0.5, "cache_write_5m": 6.25, "cache_write_1h": 10.0, "output": 25.0 },
+    "claude-sonnet-5": { "input": 2.0, "cache_read": 0.2, "cache_write_5m": 2.5, "cache_write_1h": 4.0, "output": 10.0 },
+    "claude-sonnet-5-5": { "input": 2.0, "cache_read": 0.2, "cache_write_5m": 2.5, "cache_write_1h": 4.0, "output": 10.0 },
+    "claude-fable-5-1": { "input": 10.0, "cache_read": 0.25, "cache_write_5m": 12.5, "cache_write_1h": 20.0, "output": 50.0 },
+    "claude-haiku-4-5": { "input": 1.0, "cache_read": 0.1, "cache_write_5m": 1.25, "cache_write_1h": 2.0, "output": 5.0 },
+    "claude-haiku-4-5-20251001": { "input": 1.0, "cache_read": 0.1, "cache_write_5m": 1.25, "cache_write_1h": 2.0, "output": 5.0 },
+    "$comment_openai": "OpenAI, tier Standard, conferido em 2026-09-30 em developers.openai.com/api/docs/pricing e /api/docs/models/gpt-6-sol. O Codex grava cache write em cache_write_5m; cache_write_1h repete o valor (não usado). Prompt acima de 272K cobra 2x entrada/cache e 1,5x saída — não modelado (subestima). codex-auto-review não tem preço publicado: fica de fora do custo.",
+    "gpt-6-sol": { "input": 2.0, "cache_read": 0.2, "cache_write_5m": 2.5, "cache_write_1h": 2.5, "output": 10.0 },
+    "gpt-6.1-sol": { "input": 2.0, "cache_read": 0.1, "cache_write_5m": 2.5, "cache_write_1h": 2.5, "output": 10.0 },
+    "gpt-6-luna": { "input": 0.1, "cache_read": 0.01, "cache_write_5m": 0.125, "cache_write_1h": 0.125, "output": 0.5 },
+    "gpt-6-astra": { "input": 10.0, "cache_read": 1.0, "cache_write_5m": 12.5, "cache_write_1h": 12.5, "output": 50.0 },
+    "gpt-5.6-sol": { "input": 4.0, "cache_read": 0.4, "cache_write_5m": 5.0, "cache_write_1h": 5.0, "output": 20.0 }
+  },
+  "documents": {
+    "$comment": "read_document redireciona ponteiro git: antigo para o caminho novo. Registros do Core (decisões, eventos, sessões) não se reescrevem; isto os mantém legíveis. Entrada nova quando um documento versionado mudar de lugar (2026-09-26).",
+    "moved": {
+      "FOUNDATION-SPEC-v0.1.md": "specs/FOUNDATION-SPEC-v0.1.md",
+      "HARNESS-SPEC-v0.2.md": "specs/HARNESS-SPEC-v0.2.md",
+      "MEMORY-SPEC-v0.1.md": "specs/MEMORY-SPEC-v0.1.md",
+      "ARQUITETURA-V2-CORE-BRAIN.md": "specs/ARQUITETURA-V2-CORE-BRAIN.md",
+      "AUDITORIA-2026-09-10.md": "archive/AUDITORIA-2026-09-10.md",
+      "HISTORICO-SESSOES.md": "archive/HISTORICO-SESSOES.md"
+    }
+  }
+}

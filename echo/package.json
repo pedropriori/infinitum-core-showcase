@@ -1,0 +1,17 @@
+{
+  "name": "infinitum-echo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Infinitum Echo — captura sem fricção. POST /capture → capture(inbox) no Core, bytes no R2.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

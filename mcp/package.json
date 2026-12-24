@@ -1,0 +1,40 @@
+{
+  "name": "@infinitum/core-mcp",
+  "version": "0.4.2",
+  "private": true,
+  "description": "MCP server and domain library for sharing tasks, decisions and context between coding agents. TypeScript run directly by Node, no build step.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "db:setup": "node scripts/db-setup.ts && node scripts/demo-seed.ts",
+    "db:reset": "node scripts/db-setup.ts --reset && node scripts/demo-seed.ts",
+    "demo": "node scripts/demo.ts",
+    "typecheck": "tsc",
+    "lint": "eslint .",
+    "test": "tsc && eslint . && node --test --test-concurrency=1 \"test/*.test.ts\"",
+    "harness-lint": "node scripts/harness-lint.ts",
+    "wiki-lint": "node scripts/wiki-lint.ts",
+    "wiki-format-check": "node scripts/wiki-format-check.ts",
+    "wiki-index": "node scripts/wiki-index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.1.0",
+    "dotenv": "^17.4.2",
+    "pg": "^8.23.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@modelcontextprotocol/client": "^2.1.0",
+    "@types/node": "^22.20.4",
+    "@types/pg": "^8.23.1",
+    "eslint": "^10.11.0",
+    "jiti": "^2.7.0",
+    "typescript": "~6.0.0",
+    "typescript-eslint": "^8.70.1"
+  }
+}

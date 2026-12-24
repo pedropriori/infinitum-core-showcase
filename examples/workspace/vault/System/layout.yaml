@@ -1,0 +1,14 @@
+zones: { inbox: Inbox, wiki: wiki, contexts: Contexts, daily: Daily, reports: reports, system: System, archive: Archive }
+system:
+  schema: System/schema
+  index: System/index
+  index_map: System/index.md
+  log: System/log
+  bases: System/bases
+  templates: System/Templates
+rules:
+  type_folder_only_in: wiki
+  area_folders: [product, engineering]
+  subfolder_min_items: 2
+  evidence_files: [raw.txt, raw.md, 'original.*']
+  ignored_bytes: ['*.mp4', '*.wav']

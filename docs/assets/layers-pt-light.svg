@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 504" width="1280" height="504" role="img" aria-labelledby="layers-pt-light-title layers-pt-light-desc">
+<title id="layers-pt-light-title">Onde cada regra é cobrada</title>
+<desc id="layers-pt-light-desc">Três camadas de cobrança: o hook antes da ferramenta, o servidor MCP na hora de gravar e o Postgres no dado, que vale para qualquer escritor.</desc>
+<defs>
+<marker id="layers-pt-light-a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 7 4 1 7" fill="none" stroke="#6a6862" stroke-width="1.4"/></marker>
+</defs>
+<rect x="0.75" y="0.75" width="1278.5" height="502.5" rx="16" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1.5"/>
+<rect x="208" y="48" width="864" height="120" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="236" y="88" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">Hook</text>
+<text x="416" y="88" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">antes de a ferramenta rodar</text>
+<text x="1044" y="88" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="end" xml:space="preserve">vale para clientes com o hook</text>
+<rect x="236" y="108" width="261.3333333333333" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="366.66666666666663" y="134" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">segredo em arquivo ou commit</text>
+<rect x="509.3333333333333" y="108" width="261.3333333333333" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="640" y="134" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">comando de risco</text>
+<rect x="782.6666666666666" y="108" width="261.3333333333333" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="913.3333333333333" y="134" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">arquivo proibido</text>
+<rect x="128" y="192" width="1024" height="120" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="156" y="232" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">Servidor MCP</text>
+<text x="336" y="232" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">na hora de gravar</text>
+<text x="1124" y="232" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="end" xml:space="preserve">vale para todo cliente MCP</text>
+<rect x="156" y="252" width="314.6666666666667" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="313.33333333333337" y="278" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">task com critério de pronto</text>
+<rect x="482.6666666666667" y="252" width="314.6666666666667" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="640" y="278" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">checkpoint na forma certa</text>
+<rect x="809.3333333333334" y="252" width="314.6666666666667" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="966.6666666666667" y="278" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">decisão só humana</text>
+<rect x="48" y="336" width="1184" height="120" rx="10" fill="#f1ebdd" stroke="#8a6a26" stroke-width="1.5"/>
+<text x="76" y="376" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#8a6a26" text-anchor="start" xml:space="preserve">Postgres</text>
+<text x="256" y="376" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">no próprio dado</text>
+<text x="1204" y="376" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#8a6a26" text-anchor="end" xml:space="preserve">vale para qualquer escritor, até SQL à mão</text>
+<rect x="76" y="396" width="273" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="212.5" y="422" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">conta isolada por RLS</text>
+<rect x="361" y="396" width="273" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="497.5" y="422" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">transição de status válida</text>
+<rect x="646" y="396" width="273" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="782.5" y="422" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">dependência sem ciclo</text>
+<rect x="931" y="396" width="273" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="1067.5" y="422" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">decisor humano</text>
+</svg>

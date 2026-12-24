@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 504" width="1280" height="504" role="img" aria-labelledby="layers-en-light-title layers-en-light-desc">
+<title id="layers-en-light-title">Where each rule is enforced</title>
+<desc id="layers-en-light-desc">Three layers of enforcement: the hook before a tool runs, the MCP server at write time, and Postgres in the data itself, which applies to any writer.</desc>
+<defs>
+<marker id="layers-en-light-a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 7 4 1 7" fill="none" stroke="#6a6862" stroke-width="1.4"/></marker>
+</defs>
+<rect x="0.75" y="0.75" width="1278.5" height="502.5" rx="16" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1.5"/>
+<rect x="208" y="48" width="864" height="120" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="236" y="88" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">Hook</text>
+<text x="416" y="88" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">before the tool runs</text>
+<text x="1044" y="88" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="end" xml:space="preserve">covers clients with the hook</text>
+<rect x="236" y="108" width="261.3333333333333" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="366.66666666666663" y="134" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">secret in a file or commit</text>
+<rect x="509.3333333333333" y="108" width="261.3333333333333" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="640" y="134" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">risky command</text>
+<rect x="782.6666666666666" y="108" width="261.3333333333333" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="913.3333333333333" y="134" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">forbidden file</text>
+<rect x="128" y="192" width="1024" height="120" rx="10" fill="#fdfcfa" stroke="#b0aea6" stroke-width="1.5"/>
+<text x="156" y="232" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1a1a19" text-anchor="start" xml:space="preserve">MCP server</text>
+<text x="336" y="232" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">at write time</text>
+<text x="1124" y="232" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="end" xml:space="preserve">covers every MCP client</text>
+<rect x="156" y="252" width="314.6666666666667" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="313.33333333333337" y="278" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">task with a done condition</text>
+<rect x="482.6666666666667" y="252" width="314.6666666666667" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="640" y="278" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">well-formed checkpoint</text>
+<rect x="809.3333333333334" y="252" width="314.6666666666667" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="966.6666666666667" y="278" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">human-only decisions</text>
+<rect x="48" y="336" width="1184" height="120" rx="10" fill="#f1ebdd" stroke="#8a6a26" stroke-width="1.5"/>
+<text x="76" y="376" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#8a6a26" text-anchor="start" xml:space="preserve">Postgres</text>
+<text x="256" y="376" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#6a6862" text-anchor="start" xml:space="preserve">in the data itself</text>
+<text x="1204" y="376" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#8a6a26" text-anchor="end" xml:space="preserve">covers any writer, even hand-written SQL</text>
+<rect x="76" y="396" width="273" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="212.5" y="422" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">account isolated by RLS</text>
+<rect x="361" y="396" width="273" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="497.5" y="422" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">valid status transition</text>
+<rect x="646" y="396" width="273" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="782.5" y="422" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">no dependency cycles</text>
+<rect x="931" y="396" width="273" height="40" rx="8" fill="#f8f7f3" stroke="#dcdad3" stroke-width="1"/>
+<text x="1067.5" y="422" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a19" text-anchor="middle" xml:space="preserve">human decider</text>
+</svg>

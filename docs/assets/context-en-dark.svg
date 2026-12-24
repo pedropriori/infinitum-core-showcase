@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 436" width="1280" height="436" role="img" aria-labelledby="context-en-dark-title context-en-dark-desc">
+<title id="context-en-dark-title">How the brief is built</title>
+<desc id="context-en-dark-desc">Project state goes through four steps: limit, rank, measure and shrink. The result fits in 2,000 tokens, and whatever is left out becomes a count with a way to fetch it.</desc>
+<defs>
+<marker id="context-en-dark-a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 7 4 1 7" fill="none" stroke="#a09e96" stroke-width="1.4"/></marker>
+</defs>
+<rect x="0.75" y="0.75" width="1278.5" height="434.5" rx="16" fill="#151514" stroke="#3b3b38" stroke-width="1.5"/>
+<rect x="40" y="48" width="216" height="264" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="64" y="90" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#f5f4ef" text-anchor="start" xml:space="preserve">In the database</text>
+<text x="64" y="134" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">project</text>
+<text x="64" y="170" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">tasks</text>
+<text x="64" y="206" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">decisions</text>
+<text x="64" y="242" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">conversations</text>
+<text x="64" y="278" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">captures</text>
+<line x1="256" y1="104" x2="310" y2="104" stroke="#a09e96" stroke-width="1.5" marker-end="url(#context-en-dark-a)"/>
+<line x1="548" y1="104" x2="586" y2="104" stroke="#a09e96" stroke-width="1.5" marker-end="url(#context-en-dark-a)"/>
+<line x1="706" y1="160" x2="706" y2="198" stroke="#a09e96" stroke-width="1.5" marker-end="url(#context-en-dark-a)"/>
+<line x1="588" y1="246" x2="550" y2="246" stroke="#a09e96" stroke-width="1.5" marker-end="url(#context-en-dark-a)"/>
+<line x1="548" y1="278" x2="586" y2="278" stroke="#a09e96" stroke-width="1.5" marker-end="url(#context-en-dark-a)"/>
+<text x="568" y="334" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#a09e96" text-anchor="middle" xml:space="preserve">still over budget</text>
+<rect x="312" y="48" width="236" height="112" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="332" y="86" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#f5f4ef" text-anchor="start" xml:space="preserve">Limit</text>
+<text x="332" y="114" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">n per block,</text>
+<text x="332" y="138" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">read from policy</text>
+<rect x="588" y="48" width="236" height="112" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="608" y="86" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#f5f4ef" text-anchor="start" xml:space="preserve">Rank</text>
+<text x="608" y="114" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">what changes the</text>
+<text x="608" y="138" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">next action goes first</text>
+<rect x="588" y="200" width="236" height="112" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="608" y="238" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#f5f4ef" text-anchor="start" xml:space="preserve">Measure</text>
+<text x="608" y="266" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">2 bytes per token,</text>
+<text x="608" y="290" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">from real usage</text>
+<rect x="312" y="200" width="236" height="112" rx="10" fill="#1e1e1d" stroke="#5a5953" stroke-width="1.5"/>
+<text x="332" y="238" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#f5f4ef" text-anchor="start" xml:space="preserve">Shrink</text>
+<text x="332" y="266" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">in a fixed order</text>
+<text x="332" y="290" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">until it fits</text>
+<line x1="824" y1="256" x2="886" y2="256" stroke="#a09e96" stroke-width="1.5" marker-end="url(#context-en-dark-a)"/>
+<rect x="888" y="48" width="352" height="264" rx="10" fill="#2b271d" stroke="#e3ba69" stroke-width="1.5"/>
+<text x="912" y="90" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#e3ba69" text-anchor="start" xml:space="preserve">Brief</text>
+<text x="1216" y="90" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#e3ba69" text-anchor="end" xml:space="preserve">up to 2,000 tokens</text>
+<text x="912" y="134" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">what waits for the person</text>
+<text x="912" y="170" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">ready tasks</text>
+<text x="912" y="206" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">who has what</text>
+<text x="912" y="242" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">last conversation</text>
+<text x="912" y="278" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#f5f4ef" text-anchor="start" xml:space="preserve">standing decisions</text>
+<line x1="40" y1="364" x2="1240" y2="364" stroke="#3b3b38" stroke-width="1.5"/>
+<text x="40" y="402" font-family="Switzer, ui-sans-serif, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#a09e96" text-anchor="start" xml:space="preserve">Whatever does not fit becomes a count and names the tool to fetch it:</text>
+<text x="1240" y="402" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="400" fill="#f5f4ef" text-anchor="end" xml:space="preserve">read_task, list_decisions, read_session</text>
+</svg>

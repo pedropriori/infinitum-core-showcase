@@ -1,0 +1,16 @@
+# Infinitum Echo — Cloudflare Worker.
+# Segredos (nunca aqui): ECHO_TOKEN, DATABASE_URL, INFINITUM_ACCOUNT_ID, INFINITUM_CAPTURED_BY
+#   → `npx wrangler secret put <NOME>` (ver README).
+name = "infinitum-echo"
+main = "src/index.js"
+compatibility_date = "2026-09-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true      # URL pública *.workers.dev — é a que o atalho iOS chama
+preview_urls = false    # sem URLs de preview por versão: uma porta só
+
+[[r2_buckets]]
+binding = "ECHO_BUCKET"
+bucket_name = "infinitum-echo"
+
+[observability]
+enabled = true
